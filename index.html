@@ -1,3 +1,7 @@
+#profile-title: Kwantix DNS
+#profile-update-interval: 1
+#announce: Добро пожаловать в мир рабочих DNS
+
 [
 {"remarks":"Comms DNS | Для нейросетей","dns":{"servers":["https://dns.comss.one/dns-query"],"queryStrategy":"UseIP"},"outbounds":[{"tag":"direct","protocol":"freedom"}],"routing":{"domainStrategy":"IPIfNonMatch","rules":[{"type":"field","network":"tcp,udp","outboundTag":"direct"}]}},
 {"remarks":"WebShift | Для нейросетей","dns":{"servers":["https://d.webshiftvpn.ru/dns-query"],"queryStrategy":"UseIP"},"outbounds":[{"tag":"direct","protocol":"freedom"}],"routing":{"domainStrategy":"IPIfNonMatch","rules":[{"type":"field","network":"tcp,udp","outboundTag":"direct"}]}},
@@ -7,5 +11,5 @@
 {"remarks":"Luma DNS | Для нейросетей","dns":{"servers":["https://luma.dagami.ru/dns-query"],"queryStrategy":"UseIP"},"outbounds":[{"tag":"direct","protocol":"freedom"}],"routing":{"domainStrategy":"IPIfNonMatch","rules":[{"type":"field","network":"tcp,udp","outboundTag":"direct"}]}},
 {"remarks":"WLRus | Для нейросетей","dns":{"servers":["https://dns.wlrus.cfd/dns-query"],"queryStrategy":"UseIP"},"outbounds":[{"tag":"direct","protocol":"freedom"}],"routing":{"domainStrategy":"IPIfNonMatch","rules":[{"type":"field","network":"tcp,udp","outboundTag":"direct"}]}},
 {"remarks":"Bezmezhau DNS | Для игр","dns":{"servers":["https://sync.bezmezhau.com/dns-query"],"queryStrategy":"UseIP"},"outbounds":[{"tag":"direct","protocol":"freedom"}],"routing":{"domainStrategy":"IPIfNonMatch","rules":[{"type":"field","network":"tcp,udp","outboundTag":"direct"}]}},
-{"remarks":"GeoHide DNS | Для нейросетей","DNS":{"servers":[https://us.geohide.ru/dns-query"],"queryStrategy":"UseIP"},"outbounds":[{"tag":"direct","protocol":"freedom"}],"routing":{"domainStrategy":"IPIfNonMatch","rules":[{"type":"field","network":"tcp,udp","outboundTag":"direct"}]}},
-{
+{"remarks":"GeoHide DNS | Для нейросетей","dns":{"servers":["https://us.geohide.ru/dns-query"],"queryStrategy":"UseIP"},"outbounds":[{"tag":"direct","protocol":"freedom"}],"routing":{"domainStrategy":"IPIfNonMatch","rules":[{"type":"field","network":"tcp,udp","outboundTag":"direct"}]}}
+]
